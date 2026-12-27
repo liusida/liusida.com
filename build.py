@@ -122,6 +122,8 @@ def main():
     for note in sorted((ROOT / "research-notes").glob("*/index.html")):
         if not note.parent.name.startswith("_"):
             urls.append((f"{SITE}/research-notes/{note.parent.name}/", None))
+    for page in sorted((ROOT / "a").rglob("index.html")):
+        urls.append((f"{SITE}/{page.parent.relative_to(ROOT).as_posix()}/", None))
     for p in posts:
         if (outdir / f"{p['slug']}.html").exists():
             urls.append((f"{SITE}/post/{p['slug']}", p["date"]))
