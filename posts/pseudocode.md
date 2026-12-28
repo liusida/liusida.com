@@ -14,7 +14,7 @@ It seems almost magical how ChatGPT can respond to SudoLang so naturally. Theref
 
 While SudoLang has its roots in JavaScript, the pseudocode concept can be extended to other popular programming languages as well. Python, known for its popularity, could potentially serve as a basis for pseudocode as well, allowing for straightforward interactions between Python programmers and LLMs like GPT-4.
 
-Interestingly, this intriguing idea of using pseudocode as a communication tool with LLMs isn't just limited to practical applications. It's also found a place in serious computer science research. For instance, [VisProg](https://arxiv.org/abs/2211.11559), one of the best papers presented at CVPR 2023, leverages pseudocode to guide models towards desired outcomes without the need for additional training.
+Interestingly, this intriguing idea of using pseudocode as a communication tool with LLMs isn't just limited to practical applications. It's also found a place in serious computer science research. For instance, [VisProg](https://arxiv.org/abs/2211.11559), one of the best papers presented at CVPR 2023, leverages pseudocode to guide models toward desired outcomes without the need for additional training.
 
 ## The Future of Pseudocode and Programming
 

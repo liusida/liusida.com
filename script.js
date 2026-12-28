@@ -104,7 +104,7 @@ function toggleOrder(btn) {
         if (!container) return;
 
         try {
-            var res = await fetch('data/books.json');
+            var res = await fetch('data/books.json', { cache: 'no-store' });
             if (!res.ok) return;
             var periods = await res.json();
 
@@ -150,6 +150,13 @@ function toggleOrder(btn) {
                         var comment = document.createElement('div');
                         comment.className = 'book-entry-comment';
                         comment.textContent = book.comment;
+                        if (book.catalogue) {
+                            comment.appendChild(document.createTextNode(' '));
+                            var catalogueLink = document.createElement('a');
+                            catalogueLink.href = book.catalogue;
+                            catalogueLink.textContent = 'View catalog →';
+                            comment.appendChild(catalogueLink);
+                        }
                         body.appendChild(comment);
                     }
 
