@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>How Should We Teach Math in the Age of AI? — Sida Liu</title>
+    <meta name="description" content="From two pirates sharing gold to envy-free cake cutting, a case for teaching mathematics through curiosity, useful ideas, and different levels of understanding in the age of AI.">
+    <link rel="canonical" href="https://liusida.com/post/how-should-we-teach-math-in-the-age-of-ai">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="How Should We Teach Math in the Age of AI?">
+    <meta property="og:description" content="From two pirates sharing gold to envy-free cake cutting, a case for teaching mathematics through curiosity, useful ideas, and different levels of understanding in the age of AI.">
+    <meta property="og:url" content="https://liusida.com/post/how-should-we-teach-math-in-the-age-of-ai">
+    <meta property="article:published_time" content="2027-01-02">
+    <link rel="icon" href="/favicon.ico">
+    <link rel="stylesheet" href="/style.css">
+    <script>var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);</script>
+    <script src="/lib/marked.min.js"></script>
+    <script>
+      window.MathJax = {
+        tex: {
+          inlineMath: [['$', '$'], ['\\(', '\\)']],
+          displayMath: [['$$', '$$'], ['\\[', '\\]']]
+        },
+        svg: { fontCache: 'global' }
+      };
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+    <script async defer data-website-id="b9e7a81c-fb4b-4238-96f6-2bdcb80dde85" data-auto-track="false" src="https://analytics.liusida.com/umami/script.js"></script>
+</head>
+<body>
+
+    <nav class="site-nav">
+        <a href="/" class="site-nav-home">Sida Liu</a>
+        <div class="site-nav-links">
+            <a href="/research-notes.html">Research Notes</a>
+            <a href="/writing.html">Writing</a>
+            <a href="/projects.html">Projects</a>
+            <a href="/journey.html">Journey</a>
+            <a href="/bookshelf.html">Bookshelf</a>
+        </div>
+    </nav>
+
+    <main>
+        <article class="post">
+            <header class="post-header">
+                <h1 id="post-title">How Should We Teach Math in the Age of AI?</h1>
+                <time id="post-date" datetime="2027-01-02">Jan 2, 2027</time>
+            </header>
+            <div id="post-content" data-prerendered>
+<p>In 2026, AI systems proposed solutions to hundreds of open math problems. Some mathematicians began to wonder how much of mathematics would be left for humans to do. <a href="#ref-1">[1]</a> <a href="#ref-2">[2]</a> <a href="#ref-3">[3]</a></p>
+<p>If even mathematicians are wondering about their future, the rest of us might ask a simpler question.</p>
+<p><em>If AI can do that, why should I bother studying math?</em></p>
+<p>However, I think this is a wonderful time to study math. What needs to change is the way we teach it.</p>
+<h2>Who cares?</h2>
+<p>Recently, I opened a textbook on abstract algebra. Page after page, I encountered theorems and lemmas, each accompanied by a carefully written proof.</p>
+<p>I could follow the arguments with some effort. What I couldn’t figure out was why I should care. What were these mathematicians thinking? Did they really think like computers, working through a list of instructions and applying one rule after another?</p>
+<p>I think science writers often do a much better job here. A good physics book might begin by asking why the Moon doesn’t fall to Earth. Then comes the surprise. It <em>is</em> falling. Now I want to know how it keeps missing us.</p>
+<p>By the time the author gets to the equations and the evidence, I have a reason to keep reading.</p>
+<p>And even if I can’t derive the equations of motion, I’ll never look at the Moon quite the same way again.</p>
+<p>Why shouldn’t we give students that experience in mathematics?</p>
+<h2>Two pirates and a dessert</h2>
+<p>When my son was quite young, I told him a story about two pirates who had to divide their gold. How could they do it if neither trusted the other to divide it fairly?</p>
+<p>One pirate makes two piles. The other gets to choose first.</p>
+<p>My son thought it was a good trick. Ever since then, whenever we share a dessert, one of us cuts it in two and the other gets to choose first.</p>
+<p>We never discussed why the trick works, let alone how to extend it to three or more pirates. Yet he already knows when and how to use it.</p>
+<h2>Why does the trick work?</h2>
+<p>The first pirate makes two piles that look equally valuable to him, so he’s happy with either one. If the second pirate thinks one pile is worth more, he can take it.</p>
+<p>Notice what we’ve accomplished. The pirates don’t have to agree on what the piles are worth. Neither would prefer the other’s pile.</p>
+<p>Now a third pirate shows up. The first pirate makes three piles. What if the other two both want the same one?</p>
+<p>Before we try to fix the trick, let’s write down exactly what we liked about it. Mathematicians call this idea of fairness <em>envy-freeness</em>.</p>
+<p>Give each pirate a number. Let <span class="math inline">$X_i$</span> be pirate <span class="math inline">$i$</span>’s share, and let <span class="math inline">$V_i$</span> describe how he values things.</p>
+<p>So <span class="math inline">$V_i(X_i)$</span> is how much he values his own share. Change just one letter and we get <span class="math inline">$V_i(X_j)$</span>, how much he values pirate <span class="math inline">$j$</span>’s share. The little <span class="math inline">$i$</span> on the <span class="math inline">$V$</span> stays the same because we’re looking at both piles through the same pirate’s eyes.</p>
+<p>With two more symbols, <span class="math inline">$\geq$</span> for “at least as much” and <span class="math inline">$\forall$</span> for “for all,” we can say what we want for any number of pirates.</p>
+<div class="math block">
+$$V_i(X_i) \geq V_i(X_j) \qquad \forall i,j$$
+</div>
+<p>It means each pirate values his own share at least as much as he values anyone else’s share.</p>
+<p>Can we always do that?</p>
+<p>If the treasure is a single diamond that everyone wants and nobody’s allowed to cut, we’re out of luck.</p>
+<p>So let’s go back to dessert. Imagine a cake with icing and strawberries. Some people love the icing. Others care only about the strawberries. Suppose we can cut everything as finely as we like, the value of a serving is the sum of the values of its pieces, and moving a cut a tiny bit changes its value only a tiny bit.</p>
+<p>Here’s what the <strong>envy-free cake-cutting theorem</strong> tells us.</p>
+<p>No matter how many people are at the table, there’s always a way to divide the whole cake so that nobody would rather have someone else’s share.</p>
+<p>I love that result. We’ve barely begun to puzzle over what to do with three pirates, and we already know a solution exists for a hundred.</p>
+<p>If you’re curious about the proof, <a href="https://math.hmc.edu/su/wp-content/uploads/sites/10/2019/06/Rental-harmony.pdf">Francis Su walks through it in <em>Rental Harmony</em></a>.</p>
+<h2>A call for a revolution in mathematics education</h2>
+<p>My son knew what to do with a dessert before he could read a single line of that paper.</p>
+<p>I’d like us to recognize three levels of understanding. Each is worth something.</p>
+<ol>
+<li><strong>I’ve heard of the theorem.</strong> I know an envy-free division is possible, even when people disagree about what’s valuable.</li>
+<li><strong>I can apply it.</strong> I can use the two-person trick to share a dessert, or recognize when the general theorem applies to a new problem.</li>
+<li><strong>I can prove it.</strong> I can show why such a division must exist whenever the assumptions hold.</li>
+</ol>
+<p>Why should the inability to prove a theorem prevent someone from learning more mathematics?</p>
+<p>If I know a theorem exists but do not understand its proof, I can study the proof when necessary. If I do not know the theorem exists, I may never realize that it is relevant to my problem.</p>
+<p>Now that I can ask AI to walk me through a proof whenever I need it, I’d like students to spend more of their time in school discovering what’s out there.</p>
+<p>I’d like to see entire textbooks organized around questions that make students curious. Let them try dividing the treasure. Let the third pirate show up and spoil their perfectly good solution.</p>
+<p>The same approach works in pure mathematics. The objects we play with might be numbers instead of piles of gold. Try adding consecutive odd numbers starting with 1. You get 1, 4, 9, 16, 25. Why does a square turn up every time?</p>
+<p>In either case, give students time to wish a theorem existed before telling them it does.</p>
+<p>Then let students ask AI how to divide the cake among three people. Can they find a set of preferences that makes its solution fail? Learning to spot a mistake in a convincing explanation gives us one more reason to study proofs.</p>
+<p>Even if AI eventually produces most new mathematical proofs, the number of people who benefit from mathematical knowledge could grow enormously.</p>
+<p>Is math doomed? No. I see a bright future for it. I imagine more people using mathematics with confidence, at whatever depth they need, and enjoying it enough to come back for more.</p>
+<h2>References</h2>
+<p><a id="ref-1"></a>1. OpenAI, <a href="https://openai.com/index/model-disproves-discrete-geometry-conjecture/">An OpenAI model has disproved a central conjecture in discrete geometry</a>, May 20, 2026.</p>
+<p><a id="ref-2"></a>2. OpenAI, <a href="https://openai.com/index/navier-stokes-solution/">On the Navier–Stokes Millennium Prize Problem</a>, September 8, 2026.</p>
+<p><a id="ref-3"></a>3. <em>The Guardian</em>, <a href="https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions">Tears and defiance</a>, November 29, 2026.</p>
+</div>
+        </article>
+        <section class="comments-panel" aria-label="Comments">
+            <div id="remark42"></div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="social-links">
+            <a href="https://github.com/liusida" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            </a>
+            <a href="https://www.alphaxiv.org/@sida-liu" aria-label="AlphaXiv" target="_blank" rel="noopener noreferrer">
+                <span class="alphaxiv-icon" aria-hidden="true">αXiv</span>
+            </a>
+            <a href="https://x.com/liusida2007" aria-label="X / Twitter" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="https://xhslink.com/m/9s7XWUIVsQs" aria-label="Xiaohongshu" target="_blank" rel="noopener noreferrer">
+                <img src="/images/xhs-logo.png" alt="小红书" class="xhs-icon">
+            </a>
+        </div>
+        <p class="footer-note">You can pronounce my name as <em>Star</em>, since that's what it sounds in Mandarin Chinese.</p>
+    </footer>
+
+    <script>
+    function getPostSlug() {
+        var params = new URLSearchParams(window.location.search);
+        var slug = params.get('slug');
+        if (slug) return slug;
+
+        var match = window.location.pathname.match(/^\/post\/([^\/]+)\/?$/);
+        return match ? decodeURIComponent(match[1]) : '';
+    }
+
+    function trackPostView(slug, meta) {
+        var title = meta && meta.title ? meta.title : slug;
+        var path = '/post/' + encodeURIComponent(slug);
+        var attempts = 0;
+
+        function send() {
+            if (window.umami && typeof window.umami.track === 'function') {
+                window.umami.track(function(props) {
+                    return Object.assign({}, props, {
+                        url: path,
+                        title: title + ' - Sida Liu'
+                    });
+                });
+                window.umami.track('post-view', {
+                    slug: slug,
+                    title: title
+                });
+                return;
+            }
+
+            attempts += 1;
+            if (attempts < 20) {
+                window.setTimeout(send, 250);
+            }
+        }
+
+        send();
+    }
+
+    (async function() {
+        var slug = getPostSlug();
+        if (!slug) {
+            document.getElementById('post-content').textContent = 'No post specified.';
+            return;
+        }
+
+        var preEl = document.getElementById('post-content');
+        if (preEl.hasAttribute('data-prerendered')) {
+            var preAttempts = 0;
+            (function typesetPre() {
+                if (window.MathJax && typeof window.MathJax.typesetPromise === 'function') {
+                    window.MathJax.typesetPromise([preEl]);
+                    return;
+                }
+                if (++preAttempts < 40) window.setTimeout(typesetPre, 100);
+            })();
+            trackPostView(slug, { title: document.getElementById('post-title').textContent });
+            return;
+        }
+
+        var cleanPath = '/post/' + encodeURIComponent(slug);
+        if (window.location.pathname !== cleanPath) {
+            window.history.replaceState(null, '', cleanPath);
+        }
+
+        try {
+            var results = await Promise.all([
+                fetch('/data/posts.json'),
+                fetch('/posts/' + slug + '.md')
+            ]);
+            var metaRes = results[0];
+            var mdRes = results[1];
+
+            if (!mdRes.ok) {
+                document.getElementById('post-content').textContent = 'Post not found.';
+                return;
+            }
+
+            var posts = await metaRes.json();
+            var md = await mdRes.text();
+            var meta = posts.find(function(p) { return p.slug === slug; });
+
+            if (meta) {
+                document.getElementById('post-title').textContent = meta.title;
+                var d = new Date(meta.date + 'T00:00:00');
+                var months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+                document.getElementById('post-date').textContent = months[d.getMonth()] + ' ' + d.getDate() + ', ' + d.getFullYear();
+                document.title = meta.title + ' \u2014 Sida Liu';
+            }
+
+            var contentEl = document.getElementById('post-content');
+            contentEl.innerHTML = marked.parse(md);
+
+            var mathAttempts = 0;
+            function typesetPostMath() {
+                if (window.MathJax && typeof window.MathJax.typesetPromise === 'function') {
+                    window.MathJax.typesetPromise([contentEl]);
+                    return;
+                }
+                mathAttempts += 1;
+                if (mathAttempts < 40) {
+                    window.setTimeout(typesetPostMath, 100);
+                }
+            }
+            typesetPostMath();
+            trackPostView(slug, meta);
+        } catch (e) {
+            document.getElementById('post-content').textContent = 'Error loading post.';
+        }
+    })();
+    </script>
+    <script>
+      var remark_config = {
+        host: "https://remark.liusida.com",
+        site_id: "liusida.com",
+        url: "https://liusida.com/post/" + encodeURIComponent(getPostSlug())
+      };
+    </script>
+    <script src="https://remark.liusida.com/web/embed.js"></script>    
+</body>
+</html>
